@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
-    - "Project/Keily_Perla_Resume.pdf"
+    - "Project/KeilyPerla_Resume.pdf"
 
 website:
   title: "My Portfolio"
