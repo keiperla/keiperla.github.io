@@ -23,8 +23,7 @@ format:
     theme:
       - cosmo
       - brand
-      - Project\custom.scss
-    css: Project\custom.scss
+      - Project/custom.scss
     toc: true
 
 
